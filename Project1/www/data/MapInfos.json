@@ -1,0 +1,13 @@
+[
+null,
+{"id":1,"expanded":false,"name":"MAP001","order":10,"parentId":0,"scrollX":1234.909090909091,"scrollY":975.8181818181819},
+{"id":2,"expanded":true,"name":"惡魔城堡","order":1,"parentId":0,"scrollX":1294.6666666666667,"scrollY":1600.6666666666667},
+{"id":3,"expanded":false,"name":"惡魔城堡 1F","order":2,"parentId":2,"scrollX":1295,"scrollY":800.5},
+{"id":4,"expanded":true,"name":"世界 1","order":5,"parentId":0,"scrollX":2726,"scrollY":2782},
+{"id":5,"expanded":true,"name":"森林城鎮","order":6,"parentId":4,"scrollX":706.1818181818181,"scrollY":1489.8181818181818},
+{"id":6,"expanded":false,"name":"武器商店","order":7,"parentId":5,"scrollX":712,"scrollY":436},
+{"id":7,"expanded":false,"name":"惡魔城堡 2F","order":3,"parentId":2,"scrollX":1294.6666666666667,"scrollY":1440.6666666666667},
+{"id":8,"expanded":false,"name":"惡魔城堡 3F","order":4,"parentId":2,"scrollX":1059.2727272727273,"scrollY":975.8181818181819},
+{"id":9,"expanded":false,"name":"盔甲商店","order":8,"parentId":5,"scrollX":979,"scrollY":599.5},
+{"id":10,"expanded":false,"name":"旅館 1F","order":9,"parentId":5,"scrollX":832,"scrollY":640}
+]
